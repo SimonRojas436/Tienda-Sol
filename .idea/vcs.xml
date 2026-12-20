@@ -2,11 +2,16 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../DDS-K3002-2025-Grupo-2" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../FinalAlgoritmosEstructurasDatos" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../Front_Practica/my-app" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../JavaScript-Practica" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../TP-DER-Hibernate" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../demo-hibernate" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../2025-2c-backend-grupo-08" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../2026-tpa-ma-ma-grupo-05-1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../A/Climalert" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../AlgoritmosYEstructurasDatos" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../BasesDeDatos" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../C/2026-tpa-ma-ma-grupo-05-1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../D/DisenioDeSistemasDeInformacion" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../PPP/2026-tpa-ma-ma-grupo-05-1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../Prueba/2026-tpa-ma-ma-grupo-05-1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../Test-notificationService" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../gestion-alumnos-front-server" vcs="Git" />
   </component>
 </project>
