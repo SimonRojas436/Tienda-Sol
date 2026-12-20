@@ -136,24 +136,3 @@ Base URL: `http://localhost:3000` · Documentación completa: [`Backend/api_docs
 | Pedidos | GET | `/pedidos/:id` | Obtiene un pedido |
 | Pedidos | PATCH | `/pedidos/:id` | Actualiza el estado del pedido |
 | Notificaciones | POST | `/notificaciones/:id/leerNotificacion` | Marca una notificación como leída |
-
-<details>
-<summary>Ejemplo: crear un pedido</summary>
-
-> Para una clase:
-```js
-class NombreDeClase {
-    nombreDeMetodo(parametroDeMetodo) {
-        return this.atributo_de_clase = parametroDeMetodo
-    }
-}
-```
-
-> Para una función:
-```js
-function nombreDeFuncion(parametroDeFuncion) {
-    const variable_dentro_de_funcion = parametroDeFuncion
-
-    console.log(variable_dentro_funcion)
-}
-```
