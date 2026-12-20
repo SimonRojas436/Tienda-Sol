@@ -140,148 +140,20 @@ Base URL: `http://localhost:3000` · Documentación completa: [`Backend/api_docs
 <details>
 <summary>Ejemplo: crear un pedido</summary>
 
-**Request** `POST /pedidos`
-```json
-{
-  "compradorId": "651234abcd5678ef9012",
-  "items": [{ "productoId": "...", "cantidad": 2 }],
-  "moneda": "PESO_ARG",
-  "direccionEntrega": { "...": "..." }
+> Para una clase:
+```js
+class NombreDeClase {
+    nombreDeMetodo(parametroDeMetodo) {
+        return this.atributo_de_clase = parametroDeMetodo
+    }
 }
 ```
 
-**Response** `201`
-```json
-{
-  "id": "...",
-  "comprador": "...",
-  "items": [ { "producto": "...", "cantidad": 2, "precio": 1500, "subtotal": 3000 } ],
-  "total": 3000,
-  "moneda": "PESO_ARG",
-  "estado": "PENDIENTE",
-  "historial_estados": [ { "estado": "PENDIENTE", "motivo": "Creacion del pedido" } ]
+> Para una función:
+```js
+function nombreDeFuncion(parametroDeFuncion) {
+    const variable_dentro_de_funcion = parametroDeFuncion
+
+    console.log(variable_dentro_funcion)
 }
 ```
-</details>
-
-<details>
-<summary>Ejemplo: listar productos destacados</summary>
-
-**Request** `GET /productos?sort=most_sold&page=1`
-
-**Response** `200` — array paginado de productos con `vendedor`, `titulo`, `precio`, `moneda`, `stock`, `fotos`, `categorias`, `cantidad_vendida`.
-</details>
-
----
-
-## 📁 Estructura del repositorio
-
-<details>
-<summary>Ver árbol de carpetas</summary>
-
-```
-Tienda-Sol/
-├── package.json                 # Script raíz: npm run dev (backend + frontend)
-├── Backend/
-│   ├── server.js                # Entry point Express + conexión Mongo
-│   ├── api_docs.yaml            # Documentación OpenAPI 3.0
-│   ├── changelog.md
-│   ├── clients/mongoClient.js   # Conexión Mongoose
-│   ├── routes/                  # Routers por recurso + routes.js
-│   ├── controllers/             # Controllers + schemas/ (validación Zod)
-│   ├── services/                # Lógica de negocio + validators/
-│   ├── repositories/            # Acceso a datos (Mongoose)
-│   ├── models/entities/         # Modelos: Usuario, Producto, Pedido, etc.
-│   ├── models/enums/            # EstadoPedido, etc.
-│   ├── DTOs/                    # Objetos de salida por recurso
-│   ├── mappers/                 # Mapeo JSON → entidades
-│   ├── middlewares/             # errorHandler, queryParamsHandler
-│   ├── errors/                  # Errores de dominio
-│   ├── tests/                   # Tests Jest de services + testUnitarios/
-│   └── docs/                    # Enunciado del TP (PDF)
-└── Frontend/client/
-    ├── package.json             # react-scripts (CRA)
-    ├── public/
-    └── src/
-        ├── App.js               # Rutas de la aplicación
-        ├── components/          # UI: navBar, footer, carruseles, carrito, etc.
-        ├── features/            # Páginas: home, productDetail, searchResult, etc.
-        ├── contexts/cart/       # Estado global del carrito
-        ├── services/            # ProductosService (axios → API)
-        └── mockdata/
-```
-</details>
-
----
-
-## 🚀 Puesta en marcha y pruebas
-
-### Requisitos previos
-
-- **Node.js** (compatible con `react-scripts` 5 y Express 5; se recomienda Node 18+)
-- **MongoDB** corriendo localmente en `mongodb://localhost:27017` (la base `TiendaSol` se crea sola al conectar)
-
-### Variables de entorno
-
-**Backend** (`Backend/.env.development` para dev, `.env.production` para prod):
-
-| Variable | Descripción | Ejemplo |
-|---|---|---|
-| `NODE_ENV` | Entorno de ejecución | `development` |
-| `PORT` | Puerto del backend | `3000` |
-| `API_BASE_URL` | URL base de API externa (usada por el client axios interno) | `https://jsonplaceholder.typicode.com` |
-| `ALLOWED_ORIGINS` | Orígenes permitidos por CORS (separados por coma) | `http://localhost:3001` |
-
-**Frontend** (`Frontend/client/.env`):
-
-| Variable | Descripción | Ejemplo |
-|---|---|---|
-| `REACT_APP_API_URL` | URL del backend | `http://localhost:3000` |
-| `PORT` | Puerto del frontend | `3001` |
-
-### Instalación y ejecución
-
-```bash
-# Instalar dependencias (raíz + backend + frontend)
-npm install
-cd Backend && npm install && cd ..
-cd Frontend/client && npm install && cd ../..
-
-# Desde la raíz: levanta backend y frontend en paralelo
-npm run dev
-```
-
-O por separado:
-
-```bash
-# Backend (http://localhost:3000)
-cd Backend
-npm install
-npm run dev        # desarrollo
-npm run start:prod # producción
-
-# Frontend (http://localhost:3001)
-cd Frontend/client
-npm install
-npm start
-```
-
-### Pruebas
-
-```bash
-# Tests del backend (Jest)
-cd Backend
-npm test           # o npm run test:watch
-
-# Tests del frontend (React Testing Library)
-cd Frontend/client
-npm test
-```
-
----
-
-<div align="center">
-
-Desarrollo de Software — UTN FRBA
-
-</div>
